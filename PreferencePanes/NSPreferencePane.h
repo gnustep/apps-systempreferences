@@ -28,6 +28,16 @@
 #include <Foundation/Foundation.h>
 #include <AppKit/NSNibDeclarations.h>
 
+#if defined(GNUSTEP_WITH_DLL) && !(defined(__MINGW32__) && !defined(__clang__))
+#  if BUILD_PreferencePanes_DLL
+#    define PREFPANES_EXPORT_CLASS __declspec(dllexport)
+#  else
+#    define PREFPANES_EXPORT_CLASS __declspec(dllimport)
+#  endif
+#else
+#  define PREFPANES_EXPORT_CLASS
+#endif
+
 typedef enum {
   NSUnselectCancel,	
   NSUnselectNow,	
@@ -38,6 +48,7 @@ typedef enum {
 @class NSWindow;
 @class NSView;
 
+PREFPANES_EXPORT_CLASS
 @interface NSPreferencePane : NSObject 
 {
   NSBundle *_bundle;
