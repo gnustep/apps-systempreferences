@@ -21,10 +21,9 @@
 #
 #
 
-VERSION = 1.2.1
+VERSION = 1.3.0
 PACKAGE_NAME = SystemPreferences 
 SVN_MODULE_NAME = systempreferences
-SVN_BASE_URL=svn+ssh://svn.gna.org/svn/gnustep/apps
 
 # This usually happens when you source GNUstep.sh, then run ./configure,
 # then log out, then log in again and try to compile

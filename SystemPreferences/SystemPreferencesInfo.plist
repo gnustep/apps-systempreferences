@@ -4,12 +4,12 @@
     ApplicationIcon = "SystemPreferences.tiff";
     ApplicationName = SystemPreferences;
     CFBundleIdentifier = org.gnustep.SystemPreferences;
-    ApplicationRelease = "1.2.0";
+    ApplicationRelease = "1.3.0";
     Authors = (
       "Riccardo Mottola",
       "Enrico Sersale"
     );
     URL = "http://www.gnustep.org/experience/systempreferences.html";
-    Copyright = "Copyright (C) 2005-2014 Free Software Foundation, Inc.";
+    Copyright = "Copyright (C) 2005-2026 Free Software Foundation, Inc.";
     CopyrightDescription = "Released under the GNU General Public License 2.0 or later";
 }

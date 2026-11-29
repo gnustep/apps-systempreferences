@@ -11,13 +11,12 @@ endif
 
 $(FRAMEWORK_NAME)_OBJC_FILES = \
 NSPreferencePane.m 
-                
+
 $(FRAMEWORK_NAME)_HEADER_FILES = \
 PreferencePanes.h \
-NSPreferencePane.h 
-        
+NSPreferencePane.h
+
 $(FRAMEWORK_NAME)_HAS_RESOURCE_BUNDLE = yes                                          
-        
 $(FRAMEWORK_NAME)_RESOURCE_FILES = \
     Resources/English.lproj 
 
